@@ -8,6 +8,11 @@ st.write("Pokušaj ga pogoditi!")
 if "tajni_broj" not in st.session_state:
     st.session_state.tajni_broj = random.randint(1, 20)
     st.session_state.pokusaji = 0
+    
+if st.button("🔄 Igraj ponovno"):
+    st.session_state.tajni_broj = random.randint(1, 20)
+    st.session_state.pokusaji = 0
+    st.rerun()
 
 pogodak = st.number_input(
     "Unesi broj:",
